@@ -1,0 +1,6 @@
+
+javac -classpath javassist.jar RandomNextIntTransformer.java
+
+jar cvfm slots.jar manifest.txt starter.class RandomNextIntAgent.class RandomNextIntTransformer.class
+
+java -javaagent:slots.jar -jar slots.jar
